@@ -1,0 +1,235 @@
+{
+  "generatedAt": "2026-12-17T23:16:06+00:00",
+  "quotes": {
+    "AAWH": {
+      "change": -0.0069,
+      "changePercent": -2.52,
+      "close": 0.2671,
+      "marketCap": 54.4,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.57
+    },
+    "ACB": {
+      "change": 0.28,
+      "changePercent": 7.27,
+      "close": 4.13,
+      "marketCap": 271.5,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.19
+    },
+    "CBWTF": {
+      "change": 0.11,
+      "changePercent": 4.04,
+      "close": 2.83,
+      "marketCap": 290.7,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": 0.16,
+      "trailingPE": 17.69
+    },
+    "CGC": {
+      "change": 0.0067,
+      "changePercent": 1.56,
+      "close": 0.4367,
+      "marketCap": 196.3,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.51
+    },
+    "CRLBF": {
+      "change": 0.0,
+      "changePercent": 0.0,
+      "close": 0.38,
+      "marketCap": 143.3,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.26
+    },
+    "CRON": {
+      "change": 0.03,
+      "changePercent": 1.02,
+      "close": 2.96,
+      "marketCap": 1084.8,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": 0.16,
+      "trailingPE": 18.5
+    },
+    "CURLF": {
+      "change": 0.3,
+      "changePercent": 5.0,
+      "close": 6.3,
+      "marketCap": 1669.5,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.05
+    },
+    "DBCCF": {
+      "change": 0.0,
+      "changePercent": 0.0,
+      "close": 1.2494,
+      "marketCap": 48.1,
+      "session": "2026-12-16",
+      "stale": false,
+      "trailingEps": 0.0
+    },
+    "GLAS": {
+      "change": 0.09,
+      "changePercent": 5.96,
+      "close": 1.6,
+      "marketCap": 160.2,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.69
+    },
+    "GRUSF": {
+      "change": 0.0139,
+      "changePercent": 4.09,
+      "close": 0.3539,
+      "marketCap": 88.5,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.04
+    },
+    "GTBIF": {
+      "change": 0.28,
+      "changePercent": 4.78,
+      "close": 6.14,
+      "marketCap": 1346.6,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": 0.42,
+      "trailingPE": 14.62
+    },
+    "HITI": {
+      "change": 0.03,
+      "changePercent": 1.43,
+      "close": 2.13,
+      "marketCap": 189.9,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.31
+    },
+    "INCR": {
+      "change": 0.03,
+      "changePercent": 1.01,
+      "close": 2.99,
+      "marketCap": 38.8,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -1.07
+    },
+    "JUSH": {
+      "change": 0.0085,
+      "changePercent": 2.15,
+      "close": 0.4045,
+      "marketCap": 94.8,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.26
+    },
+    "MRMD": {
+      "change": 0.0008,
+      "changePercent": 2.16,
+      "close": 0.0378,
+      "marketCap": 15.3,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.04
+    },
+    "OGI": {
+      "change": 0.0148,
+      "changePercent": 2.71,
+      "close": 0.5618,
+      "marketCap": 79.3,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": 0.43,
+      "trailingPE": 1.31
+    },
+    "PLNH": {
+      "close": 0.083,
+      "marketCap": 27.8,
+      "session": "2026-12-14",
+      "stale": false,
+      "trailingEps": -0.08
+    },
+    "RYM": {
+      "change": 0.26,
+      "changePercent": 2.35,
+      "close": 11.34,
+      "marketCap": 24.7,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -5.08
+    },
+    "SNDL": {
+      "change": 0.02,
+      "changePercent": 1.5,
+      "close": 1.35,
+      "marketCap": 329.1,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.17
+    },
+    "TLRY": {
+      "change": 0.06,
+      "changePercent": 3.37,
+      "close": 1.84,
+      "marketCap": 271.9,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -1.41
+    },
+    "TRLV": {
+      "change": 0.33,
+      "changePercent": 3.1,
+      "close": 10.97,
+      "marketCap": 1871.8,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -2.4
+    },
+    "TSNDF": {
+      "change": 0.0185,
+      "changePercent": 5.08,
+      "close": 0.3825,
+      "marketCap": 142.4,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -0.09
+    },
+    "VFF": {
+      "change": 0.12,
+      "changePercent": 5.36,
+      "close": 2.36,
+      "marketCap": 288.7,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": 0.18,
+      "trailingPE": 13.11
+    },
+    "VREOF": {
+      "change": 0.302,
+      "changePercent": 4.62,
+      "close": 6.84,
+      "marketCap": 432.4,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -1.32
+    },
+    "VRNO": {
+      "change": 0.13,
+      "changePercent": 3.29,
+      "close": 4.08,
+      "marketCap": 297.6,
+      "session": "2026-12-17",
+      "stale": false,
+      "trailingEps": -2.67
+    }
+  },
+  "session": "2026-12-17",
+  "source": "Yahoo Finance via yfinance"
+}
